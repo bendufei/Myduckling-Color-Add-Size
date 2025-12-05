@@ -1,0 +1,5 @@
+{
+  "name": "Myduckling2.0",
+  "description": "A product image editor powered by Gemini 2.5 Flash. Upload product photos, use AI to change backgrounds or styles, and easily add professional dimension annotations.",
+  "requestFramePermissions": []
+}
